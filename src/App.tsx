@@ -1048,7 +1048,7 @@ function Site({
                 <p className="text-xl font-extrabold uppercase leading-tight tracking-tight md:text-2xl">
                   Shree Hari Dental Clinic
                   <br />
-                  &amp; Implant Centre
+                  Orthodontic &amp; Implant Care
                 </p>
               </div>
               <p className="mt-3 text-sm font-semibold text-teal-300">{CLINIC_INFO.tagline}</p>
